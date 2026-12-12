@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — The Hidden Kingdom of Ravana</title>
+  <meta name="description" content="Contact the editorial and travel planning desk of The Hidden Kingdom of Ravana for itinerary guidance, source feedback, or trail updates.">
+  <meta name="theme-color" content="#091610">
+  <meta property="og:title" content="Contact — The Hidden Kingdom of Ravana">
+  <meta property="og:image" content="assets/images/koneswaram.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="contact">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="assets/images/koneswaram.jpg" alt="Coastal headland overlooking the Indian Ocean in Sri Lanka" width="960" height="720">
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav.contact">Contact</span>
+        </nav>
+        <span class="eyebrow" data-i18n="contact.eyebrow">Travel Concierge &amp; Editorial Desk</span>
+        <h1 data-i18n="contact.title">Contact Us</h1>
+        <p class="lead" data-i18n="contact.lead">
+          Planning a heritage circuit, researching site documentation, or reporting trail updates? Send a message to our editorial and travel planning desk.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="form-card">
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contact-name" data-i18n="contact.nameLabel">Full Name</label>
+                  <input id="contact-name" name="name" type="text" required autocomplete="name">
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+                <div class="form-field">
+                  <label for="contact-email" data-i18n="contact.emailLabel">Email Address</label>
+                  <input id="contact-email" name="email" type="email" required autocomplete="email">
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+                <div class="form-field">
+                  <label for="contact-topic" data-i18n="contact.topicLabel">Inquiry Topic</label>
+                  <select id="contact-topic" name="topic"></select>
+                </div>
+                <div class="form-field">
+                  <label for="contact-message" data-i18n="contact.messageLabel">Your Message</label>
+                  <textarea id="contact-message" name="message" rows="5" required></textarea>
+                  <span class="field-error" id="error-message" role="alert"></span>
+                </div>
+                <div>
+                  <button type="submit" class="btn btn--gold" data-i18n="contact.submitBtn">Send Inquiry</button>
+                </div>
+                <p style="font-size:0.83rem;color:var(--text-muted);margin:0;" data-i18n="contact.staticNotice">
+                  Note: Because this website is hosted on static infrastructure (GitHub Pages), submitting prepares a verified summary and optional email handoff without collecting server-side data.
+                </p>
+                <div class="form-status" id="form-status" tabindex="-1" role="status">
+                  <h3 style="margin:0 0 0.35rem;font-size:1.25rem;color:var(--gold-bright);" data-i18n="contact.successTitle">Inquiry Prepared Successfully</h3>
+                  <p style="margin:0 0 0.85rem;font-size:0.9rem;" data-i18n="contact.successBody">Thank you. Your inquiry has been validated. You can open it directly in your email client below or copy the formatted message.</p>
+                  <a id="mailto-handoff" class="btn btn--gold btn--sm" href="#" data-i18n="contact.openMailto">Open in Email Client</a>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <aside class="epistemic-box">
+            <h2 style="font-size:1.45rem;" data-i18n="contact.officialResources">Official Sri Lankan Heritage &amp; Tourism Portals</h2>
+            <ul class="footer-links" style="margin-top:1rem;gap:0.75rem;">
+              <li><a href="https://www.srilanka.travel/" target="_blank" rel="noopener noreferrer">Sri Lanka Tourism Development Authority (SLTDA) ↗</a></li>
+              <li><a href="https://www.archaeology.gov.lk/" target="_blank" rel="noopener noreferrer">Department of Archaeology Sri Lanka ↗</a></li>
+              <li><a href="https://www.dwc.gov.lk/" target="_blank" rel="noopener noreferrer">Department of Wildlife Conservation (Ritigala / Ussangoda) ↗</a></li>
+              <li><a href="https://ccf.gov.lk/" target="_blank" rel="noopener noreferrer">Central Cultural Fund (Sigiriya UNESCO Site) ↗</a></li>
+            </ul>
+            <hr style="border:0;border-top:1px solid var(--border-subtle);margin:1.5rem 0;">
+            <p style="font-size:0.88rem;margin:0;">
+              <strong>Editorial Desk:</strong> Colombo &amp; Ella, Sri Lanka<br>
+              <strong>Languages:</strong> English · සිංහල · नेपाली
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script defer src="js/data/translations-en.js"></script>
+  <script defer src="js/data/translations-si.js"></script>
+  <script defer src="js/data/translations-ne.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/pages/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ravana-Related Destinations — The Hidden Kingdom of Ravana</title>
+  <meta name="description" content="Explore Ravana Cave, Ravana Falls, Ella, Ritigala, Yahangala, Seetha Amman, Sigiriya, Koneswaram, Munneswaram, Ussangoda, Rumassala, and Lakegala.">
+  <meta name="theme-color" content="#091610">
+  <meta property="og:title" content="Ravana-Related Destinations in Sri Lanka">
+  <meta property="og:image" content="assets/images/ravana-falls.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="destinations">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="assets/images/ravana-falls.jpg" alt="Ravana Falls cascading through emerald rainforest in Ella" width="960" height="720">
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav.destinations">Destinations</span>
+        </nav>
+        <span class="eyebrow" data-i18n="destinations.eyebrow">Sacred &amp; Historic Geography</span>
+        <h1 data-i18n="destinations.title">Ravana-Related Destinations</h1>
+        <p class="lead" data-i18n="destinations.lead">
+          Explore twelve remarkable Sri Lankan places—each documented with verified history, local folklore, Ramayana connections, and practical visitor guidance.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="search-controls">
+          <div class="filter-bar" id="region-filter-bar" style="margin-bottom:0;" role="group" aria-label="Filter by region">
+            <button type="button" class="filter-pill" data-region="all" aria-pressed="true" data-i18n="destinations.regions.all">All Regions</button>
+            <button type="button" class="filter-pill" data-region="uva" aria-pressed="false" data-i18n="destinations.regions.uva">Uva Highlands</button>
+            <button type="button" class="filter-pill" data-region="northCentral" aria-pressed="false" data-i18n="destinations.regions.northCentral">Cultural Triangle &amp; Knuckles</button>
+            <button type="button" class="filter-pill" data-region="central" aria-pressed="false" data-i18n="destinations.regions.central">Central Highlands</button>
+            <button type="button" class="filter-pill" data-region="eastNorth" aria-pressed="false" data-i18n="destinations.regions.eastNorth">East &amp; Northwest Coast</button>
+            <button type="button" class="filter-pill" data-region="south" aria-pressed="false" data-i18n="destinations.regions.south">Southern Coast</button>
+          </div>
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <label class="sr-only" for="destination-search" data-i18n="common.searchPlaceholder">Search sites</label>
+            <input id="destination-search" class="search-input" type="search" data-i18n-placeholder="common.searchPlaceholder" placeholder="Search sites, regions, or traditions...">
+          </div>
+        </div>
+
+        <div class="grid grid--3" id="destinations-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script defer src="js/data/translations-en.js"></script>
+  <script defer src="js/data/translations-si.js"></script>
+  <script defer src="js/data/translations-ne.js"></script>
+  <script defer src="js/data/destinations.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/pages/destinations.js"></script>
+</body>
+</html>

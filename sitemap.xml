@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>index.html</loc><priority>1.0</priority></url>
+  <url><loc>history.html</loc><priority>0.9</priority></url>
+  <url><loc>destinations.html</loc><priority>0.9</priority></url>
+  <url><loc>destination.html?id=ravana-cave</loc><priority>0.8</priority></url>
+  <url><loc>destination.html?id=ravana-falls</loc><priority>0.8</priority></url>
+  <url><loc>destination.html?id=ella</loc><priority>0.8</priority></url>
+  <url><loc>destination.html?id=ritigala</loc><priority>0.8</priority></url>
+  <url><loc>destination.html?id=yahangala</loc><priority>0.8</priority></url>
+  <url><loc>destination.html?id=seetha-amman</loc><priority>0.8</priority></url>
+  <url><loc>map.html</loc><priority>0.9</priority></url>
+  <url><loc>guides.html</loc><priority>0.8</priority></url>
+  <url><loc>gallery.html</loc><priority>0.7</priority></url>
+  <url><loc>about.html</loc><priority>0.6</priority></url>
+  <url><loc>contact.html</loc><priority>0.6</priority></url>
+</urlset>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ravana History &amp; Legends — The Hidden Kingdom of Ravana</title>
+  <meta name="description" content="Distinguishing documented Sri Lankan archaeology and Brahmi inscriptions from Sinhala oral folklore and Ramayana epic traditions.">
+  <meta name="theme-color" content="#091610">
+  <meta property="og:title" content="Ravana History &amp; Legends — The Hidden Kingdom of Ravana">
+  <meta property="og:description" content="Explore how archaeology, Sinhala folklore, and the Ramayana epic view Sri Lanka's ancient past.">
+  <meta property="og:image" content="assets/images/ritigala.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="history">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="assets/images/ritigala.jpg" alt="Ancient stone monastery walkway at Ritigala forest reserve" width="960" height="720">
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav.history">History &amp; Legends</span>
+        </nav>
+        <span class="eyebrow" data-i18n="history.eyebrow">Historiography &amp; Tradition</span>
+        <h1 data-i18n="history.title">Ravana History &amp; Legends</h1>
+        <p class="lead" data-i18n="history.lead">
+          Separating verifiable Sri Lankan prehistory and classical archaeology from folkloric memory and the epic literature of the Ramayana.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="epistemic-box reveal" style="margin-bottom:2.5rem;">
+          <h2 style="font-size:1.55rem;" data-i18n="history.methodTitle">How to Read This Archive</h2>
+          <p style="margin:0;" data-i18n="history.methodBody">
+            Archaeologists study material remains—stone tools, monastic architecture, and Brahmi inscriptions. Folklorists study oral stories that explain dramatic topography. Literary scholars and devotees engage with the Ramayana as a monumental Sanskrit and Tamil epic. Keeping these lenses distinct enriches all three.
+          </p>
+        </div>
+
+        <div style="margin-bottom:1.25rem;">
+          <p style="font-size:0.9rem;color:var(--gold-primary);margin-bottom:0.65rem;" data-i18n="history.filterLabel">Filter by source discipline:</p>
+          <div class="filter-bar" id="history-filter-bar" role="group" aria-label="Filter timeline by discipline">
+            <button type="button" class="filter-pill" data-history-filter="all" aria-pressed="true" data-i18n="history.filterAll">All Perspectives</button>
+            <button type="button" class="filter-pill" data-history-filter="documented" aria-pressed="false" data-i18n="history.filterDocumented">Documented History</button>
+            <button type="button" class="filter-pill" data-history-filter="folklore" aria-pressed="false" data-i18n="history.filterFolklore">Local Folklore</button>
+            <button type="button" class="filter-pill" data-history-filter="ramayana" aria-pressed="false" data-i18n="history.filterRamayana">Ramayana Traditions</button>
+          </div>
+        </div>
+
+        <div class="timeline" id="history-timeline-mount"></div>
+      </div>
+    </section>
+
+    <section class="section section--charcoal">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow" data-i18n="home.lensEyebrow">Intellectual Integrity</span>
+          <h2 data-i18n="history.mythsTitle">Examining Popular Modern Claims</h2>
+          <p class="lead" data-i18n="history.mythsLead">
+            Several contemporary claims circulate widely online. Here is how current scholarship evaluates them:
+          </p>
+        </header>
+        <div class="grid grid--3" id="history-myths-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script defer src="js/data/translations-en.js"></script>
+  <script defer src="js/data/translations-si.js"></script>
+  <script defer src="js/data/translations-ne.js"></script>
+  <script defer src="js/data/history-timeline.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/pages/history.js"></script>
+</body>
+</html>

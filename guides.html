@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Guides &amp; Itineraries — The Hidden Kingdom of Ravana</title>
+  <meta name="description" content="Curated 3-day, 5-day, and 7-day Sri Lanka heritage itineraries covering Ella, Ravana Cave, Ritigala, Yahangala, and coastal temples with monsoon guidance.">
+  <meta name="theme-color" content="#091610">
+  <meta property="og:title" content="Travel Guides &amp; Itineraries — The Hidden Kingdom of Ravana">
+  <meta property="og:image" content="assets/images/ella-highlands.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="guides">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="assets/images/ella-highlands.jpg" alt="Misty tea ridges and cloud forests in Ella" width="960" height="720">
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav.guides">Travel Guides</span>
+        </nav>
+        <span class="eyebrow" data-i18n="guides.eyebrow">Field Planning</span>
+        <h1 data-i18n="guides.title">Travel Guides &amp; Itineraries</h1>
+        <p class="lead" data-i18n="guides.lead">
+          Thoughtfully paced multi-day routes with seasonal monsoon advice, Strict Nature Reserve permits, and respectful temple protocols.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="itinerary-tabs" id="itinerary-tabs" role="group" aria-label="Select itinerary"></div>
+        <div id="itinerary-detail"></div>
+      </div>
+    </section>
+
+    <section class="section section--charcoal">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-i18n="guides.eyebrow">Field Planning</span>
+          <h2 data-i18n="guides.advisoryTitle">Essential Sri Lanka Travel Advisories</h2>
+        </header>
+        <div class="grid grid--3" id="advisories-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script defer src="js/data/translations-en.js"></script>
+  <script defer src="js/data/translations-si.js"></script>
+  <script defer src="js/data/translations-ne.js"></script>
+  <script defer src="js/data/itineraries.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/pages/guides.js"></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Sri Lanka Map — The Hidden Kingdom of Ravana</title>
+  <meta name="description" content="Explore an interactive topographic map of Sri Lanka linking Ravana Cave, Ravana Falls, Ella, Ritigala, Yahangala, and coastal heritage sanctuaries.">
+  <meta name="theme-color" content="#091610">
+  <meta property="og:title" content="Interactive Sri Lanka Kingdom Map">
+  <meta property="og:image" content="assets/images/yahangala.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="map">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="assets/images/yahangala.jpg" alt="Yahangala ridge in Sri Lanka's Knuckles mountain range" width="960" height="720">
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav.map">Interactive Map</span>
+        </nav>
+        <span class="eyebrow" data-i18n="map.eyebrow">Interactive Cartography</span>
+        <h1 data-i18n="map.title">Sri Lanka Kingdom Map</h1>
+        <p class="lead" data-i18n="map.lead">
+          Select any marker across the highlands, dry-zone forests, and coastlines to inspect coordinates, travel corridors, and evidence layers.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter map trails">
+          <button type="button" class="filter-pill" data-trail="all" aria-pressed="true" data-i18n="map.trailAll">All Sites</button>
+          <button type="button" class="filter-pill" data-trail="highland" aria-pressed="false" data-i18n="map.trailHighland">Highland Sanctuary Trail</button>
+          <button type="button" class="filter-pill" data-trail="north" aria-pressed="false" data-i18n="map.trailNorth">Ancient North &amp; Monoliths</button>
+          <button type="button" class="filter-pill" data-trail="coast" aria-pressed="false" data-i18n="map.trailCoast">Coastal Headlands</button>
+        </div>
+
+        <div class="map-workspace">
+          <div class="map-stage">
+            <div class="map-toolbar">
+              <span style="font-size:0.82rem;color:var(--gold-primary);" data-i18n="map.selectHint">Click any gold pin or choose a site below</span>
+              <div class="map-zoom-controls">
+                <button type="button" class="map-zoom-btn" id="map-zoom-in" aria-label="Zoom in">+</button>
+                <button type="button" class="map-zoom-btn" id="map-zoom-out" aria-label="Zoom out">−</button>
+                <button type="button" class="map-zoom-btn" id="map-zoom-reset" aria-label="Reset zoom" style="width:auto;padding-inline:0.65rem;border-radius:999px;font-size:0.74rem;">1:1</button>
+              </div>
+            </div>
+
+            <div class="map-svg-wrap">
+              <svg id="sri-lanka-svg" class="sri-lanka-svg" viewBox="0 0 420 560" role="img" aria-label="Interactive topographic map of Sri Lanka showing 12 Ravana-related heritage destinations">
+                <defs>
+                  <radialGradient id="islandGrad" cx="50%" cy="55%" r="55%">
+                    <stop offset="0%" stop-color="#1d3f2f"/>
+                    <stop offset="65%" stop-color="#132a20"/>
+                    <stop offset="100%" stop-color="#0d1d16"/>
+                  </radialGradient>
+                </defs>
+
+                <!-- Subtle graticule lines -->
+                <g stroke="rgba(200,164,93,0.09)" stroke-width="1">
+                  <line x1="0" y1="140" x2="420" y2="140"/>
+                  <line x1="0" y1="280" x2="420" y2="280"/>
+                  <line x1="0" y1="420" x2="420" y2="420"/>
+                  <line x1="140" y1="0" x2="140" y2="560"/>
+                  <line x1="280" y1="0" x2="280" y2="560"/>
+                </g>
+
+                <!-- Sri Lanka Coastline Silhouette -->
+                <path id="sri-lanka-land"
+                  d="M164,22 L188,26 L202,42 L185,54 L208,68 L244,96 L284,122 L296,136 L292,162 L318,210 L344,268 L358,330 L356,392 L340,446 L308,486 L266,508 L216,536 L168,524 L132,484 L118,430 L114,376 L109,316 L106,262 L102,216 L118,176 L124,138 L142,96 L154,60 L142,36 Z"
+                  fill="url(#islandGrad)" stroke="#c8a45d" stroke-width="1.6"/>
+
+                <!-- Central Highland Topographic Contours -->
+                <path d="M188,312 C216,288 264,294 276,336 C288,378 278,424 240,432 C202,440 176,396 174,358 C172,334 176,322 188,312 Z"
+                      fill="rgba(200,164,93,0.07)" stroke="rgba(200,164,93,0.28)" stroke-width="1" stroke-dasharray="3 3"/>
+                <path d="M206,336 C224,322 252,328 258,356 C264,384 252,408 228,408 C206,408 196,384 198,358 Z"
+                      fill="rgba(200,164,93,0.08)" stroke="rgba(200,164,93,0.34)" stroke-width="1"/>
+
+                <!-- Mahaweli River Line -->
+                <path d="M214,358 C236,336 254,282 268,224 C276,184 282,156 286,134"
+                      fill="none" stroke="rgba(127,179,153,0.35)" stroke-width="1.4"/>
+
+                <!-- Compass Rose -->
+                <g transform="translate(362, 62)" stroke="#c8a45d" fill="none" opacity="0.72">
+                  <circle cx="0" cy="0" r="18" stroke-width="0.9"/>
+                  <path d="M0,-22 L4,-4 L22,0 L4,4 L0,22 L-4,4 L-22,0 L-4,-4 Z" stroke-width="0.9" fill="rgba(200,164,93,0.12)"/>
+                  <text x="-4" y="-25" fill="#e0c182" stroke="none" font-size="10" font-family="serif">N</text>
+                </g>
+
+                <!-- Dynamic Trail Lines & Pins -->
+                <g id="map-trail-layer"></g>
+                <g id="map-pins-layer"></g>
+              </svg>
+            </div>
+          </div>
+
+          <aside class="map-sidebar" aria-label="Selected Destination Preview">
+            <div id="map-detail-mount"></div>
+            <div class="map-site-list" id="map-site-list" aria-label="Destination directory"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script defer src="js/data/translations-en.js"></script>
+  <script defer src="js/data/translations-si.js"></script>
+  <script defer src="js/data/translations-ne.js"></script>
+  <script defer src="js/data/destinations.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/pages/map.js"></script>
+</body>
+</html>

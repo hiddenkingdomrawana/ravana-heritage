@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery — The Hidden Kingdom of Ravana</title>
+  <meta name="description" content="Curated landscape photography of Sri Lanka's highland valleys, caves, waterfalls, ancient stone monasteries, and coastal cliffs.">
+  <meta name="theme-color" content="#091610">
+  <meta property="og:title" content="Photo Gallery — The Hidden Kingdom of Ravana">
+  <meta property="og:image" content="assets/images/sigiriya.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="gallery">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img src="assets/images/sigiriya.jpg" alt="Sigiriya rock fortress at dawn in Sri Lanka" width="960" height="720">
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span data-i18n="nav.gallery">Gallery</span>
+        </nav>
+        <span class="eyebrow" data-i18n="gallery.eyebrow">Visual Anthology</span>
+        <h1 data-i18n="gallery.title">Photo Gallery</h1>
+        <p class="lead" data-i18n="gallery.lead">
+          Light, mist, granite, and monsoon green across Sri Lanka's highland valleys, ancient monastic ruins, and dramatic ocean cliffs.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter gallery by landscape">
+          <button type="button" class="filter-pill" data-gallery-cat="all" aria-pressed="true" data-i18n="gallery.catAll">All Landscapes</button>
+          <button type="button" class="filter-pill" data-gallery-cat="highlands" aria-pressed="false" data-i18n="gallery.catHighlands">Highlands &amp; Waterfalls</button>
+          <button type="button" class="filter-pill" data-gallery-cat="ancient" aria-pressed="false" data-i18n="gallery.catAncient">Monoliths &amp; Ancient Stone</button>
+          <button type="button" class="filter-pill" data-gallery-cat="coast" aria-pressed="false" data-i18n="gallery.catCoast">Coastal Headlands</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" data-i18n-aria="gallery.closeLightbox" aria-label="Close full view">×</button>
+      <img id="lightbox-img" src="assets/images/hero-ella-mist.jpg" alt="">
+      <div class="lightbox-meta">
+        <div>
+          <h3 id="lightbox-title" style="margin:0 0 0.2rem;"></h3>
+          <span id="lightbox-region" style="font-size:0.85rem;color:var(--gold-primary);"></span>
+        </div>
+        <div style="display:flex;gap:0.6rem;align-items:center;">
+          <button type="button" class="btn btn--outline btn--sm" id="lightbox-prev" aria-label="Previous image">←</button>
+          <button type="button" class="btn btn--outline btn--sm" id="lightbox-next" aria-label="Next image">→</button>
+          <a class="btn btn--gold btn--sm" id="lightbox-link" href="destination.html">Explore Dossier →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer-mount"></div>
+
+  <script defer src="js/data/translations-en.js"></script>
+  <script defer src="js/data/translations-si.js"></script>
+  <script defer src="js/data/translations-ne.js"></script>
+  <script defer src="js/data/destinations.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/pages/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destination Dossier — The Hidden Kingdom of Ravana</title>
+  <meta name="description" content="Detailed historical, folkloric, Ramayana, and practical travel dossier for Ravana-related destinations across Sri Lanka.">
+  <meta name="theme-color" content="#091610">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="destination">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero-bg">
+        <img id="detail-hero-img" src="assets/images/ravana-cave.jpg" alt="Destination landscape" width="960" height="720">
+      </div>
+      <div class="container page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
+          <span aria-hidden="true">/</span>
+          <span id="detail-crumb-name">Ravana Cave</span>
+        </nav>
+        <span class="eyebrow" id="detail-region">Ella · Uva Province</span>
+        <h1 id="detail-title">Ravana Cave</h1>
+        <p class="lead" id="detail-summary"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="dossier-grid">
+          <div>
+            <article class="evidence-pillar evidence-pillar--history">
+              <span class="tier-badge tier-badge--history" data-i18n="tiers.historyShort">Documented History</span>
+              <h2 style="margin-top:0.75rem;font-size:1.55rem;" data-i18n="destinationDetail.tabHistory">Documented History &amp; Geology</h2>
+              <p id="detail-history-body" style="margin:0;"></p>
+            </article>
+
+            <article class="evidence-pillar evidence-pillar--folklore">
+              <span class="tier-badge tier-badge--folklore" data-i18n="tiers.folkloreShort">Local Folklore</span>
+              <h2 style="margin-top:0.75rem;font-size:1.55rem;" data-i18n="destinationDetail.tabFolklore">Local Sinhala Folklore</h2>
+              <p id="detail-folklore-body" style="margin:0;"></p>
+            </article>
+
+            <article class="evidence-pillar evidence-pillar--ramayana">
+              <span class="tier-badge tier-badge--ramayana" data-i18n="tiers.ramayanaShort">Ramayana Tradition</span>
+              <h2 style="margin-top:0.75rem;font-size:1.55rem;" data-i18n="destinationDetail.tabRamayana">Ramayana Tradition</h2>
+              <p id="detail-ramayana-body" style="margin:0;"></p>
+            </article>
+
+            <article class="epistemic-box" style="margin-top:1.75rem;">
+              <h3 data-i18n="destinationDetail.practicalTitle">Visitor Planning &amp; Etiquette</h3>
+              <p><strong style="color:var(--gold-bright);" data-i18n="common.gettingThere">Getting There</strong>: <span id="detail-getting-there"></span></p>
+              <p style="margin:0;"><strong style="color:var(--gold-bright);" data-i18n="common.etiquette">Etiquette &amp; Dress</strong>: <span id="detail-etiquette"></span></p>
+            </article>
+          </div>
+
+          <aside class="facts-panel" aria-label="Site Telemetry">
+            <span class="eyebrow" data-i18n="destinationDetail.quickFacts">Site Telemetry</span>
+            <dl class="facts-list">
+              <div class="fact-row"><dt data-i18n="common.province">Province</dt><dd id="fact-province">—</dd></div>
+              <div class="fact-row"><dt data-i18n="common.elevation">Elevation</dt><dd id="fact-elevation">—</dd></div>
+              <div class="fact-row"><dt data-i18n="common.coordinates">Coordinates</dt><dd id="fact-coords">—</dd></div>
+              <div class="fact-row"><dt data-i18n="common.bestSeason">Best Season</dt><dd id="fact-season">—</dd></div>
+              <div class="fact-row"><dt data-i18n="common.accessLevel">Access &amp; Terrain</dt><dd id="fact-access">—</dd></div>
+              <div class="fact-row"><dt data-i18n="common.visitingHours">Visiting Hours</dt><dd id="fact-hours">—</dd></div>
+            </dl>
+            <div style="display:flex;flex-direction:column;gap:0.65rem;">
+              <a class="btn btn--gold" id="detail-map-link" href="map.html" data-i18n="common.viewOnMap">View on Map</a>
+              <a class="btn btn--outline" href="destinations.html" data-i18n="common.backToAll">All Destinations</a>
+            </div>
+          </aside>
+        </div>
+
+        <div style="margin-top:3.5rem;">
+          <p style="font-size:0.9rem;color:var(--gold-primary);margin-bottom:0.75rem;" data-i18n="destinationDetail.switchLabel">Explore another destination:</p>
+          <div class="filter-bar" id="detail-site-switcher"></div>
+        </div>
+
+        <div style="margin-top:3rem;">
+          <h2 data-i18n="common.nearbySites">Nearby Kingdom Trail Stops</h2>
+          <div class="grid grid--3" id="detail-nearby-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script defer src="js/data/translations-en.js"></script>
+  <script defer src="js/data/translations-si.js"></script>
+  <script defer src="js/data/translations-ne.js"></script>
+  <script defer src="js/data/destinations.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/layout.js"></script>
+  <script defer src="js/pages/destination-detail.js"></script>
+</body>
+</html>
